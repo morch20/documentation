@@ -141,6 +141,32 @@ The recommended approach is to use key-pair-based authentication rather than pas
 
 <br />
 
+**Good to know**
+You can run your server headless (without an GUI just the terminal) if you only plan to use it through SSH.
+
+You can achieve that by doing the following:
+
+1. Boot into multi-user mode without starting graphical desktop environment
+    ```bash
+    sudo systemctl set-default multi-user.target
+    ```
+2. Verify changes:
+    ```bash
+    systemctl get-default
+    ```
+3. Reboot:
+    ```bash
+    sudo reboot
+    ```
+You should be able to ssh into the server normally. Connecting a monitor, mouse, and keyboard still works on the server; all you will see is a terminal instead of a GUI.
+
+You can always restore the graphical desktop environment by running:
+```bash
+sudo systemctl set-default graphical.target
+```
+
+<br />
+
 ## Password Authentication
 
 From the Mac Terminal:
