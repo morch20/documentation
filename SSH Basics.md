@@ -32,6 +32,7 @@ Secure Enclave keys.
 
 ### Important security notes
 
+-   We recommend you configure a DHCP reservation so your server (Debian) always has the same IP Address
 -   A public key belongs on the server; a private key stays on the
     client.
 -   A key passphrase protects a private-key file at rest. It is not the
@@ -134,6 +135,9 @@ The recommended approach is to use key-pair-based authentication rather than pas
 
 2. A traditional key pair protected by a passphrase — the passphrase can be stored securely in Apple's Passwords app, making it easy to retrieve when needed. This provides a backup authentication method if Touch ID is unavailable or the Mac containing the Secure Enclave key is damaged or inaccessible.
 
+<br />
+
+> We recommend you configure a DHCP reservation so your server (Debian) always has the same IP Address
 
 <br />
 
